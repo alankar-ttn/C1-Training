@@ -86,5 +86,5 @@ All work was done on feature branch `cursor/phase1-env-setup` per Cloud Agent br
 | Backend | `src/app.js`, `src/index.js`, `config/`, `controllers/`, `routes/`, `models/`, `middleware/`, `utils/`, `tests/`, `scripts/` |
 | Frontend | `src/App.jsx`, `src/api.js`, `src/components/`, `src/utils/stateMachine.js` |
 | Database | `database/seed-data.js` |
-| Docs | `api-contract.md`, `design-notes.md`, `tool-workflow.md`, `debugging-notes.md`, `reflection.md`, `pr-description.md`, `test-results.md` |
+| Docs | `api-contract.md`, `design-notes.md`, `tool-workflow.md`, `debugging-notes.md`, `reflection.md`, `pr-description.md`, `test-results.md`, `requirements-analysis.md`, `acceptance-criteria.md`, `data-model.md`, `ui-flow.md`, `test-strategy.md`, `ai-prompts/`, `tool-specific/cursor-workflow/` |
 | Config | `.env.example`, `.gitignore`, `jest.config.js`, `vite.config.js` |

@@ -5,11 +5,14 @@ A full-stack support ticket management application built with Node.js/Express, R
 ## Project Structure
 
 ```
-├── backend/          # Express API server
-├── frontend/         # React client application
-├── database/         # Database seed scripts
-├── .env.example      # Environment variable template
-└── implementation-plan.md
+├── backend/                    # Express API server
+├── frontend/                   # React client application
+├── database/                   # Seed scripts and setup notes
+├── ai-prompts/                 # AI prompt history by activity
+├── tool-specific/
+│   └── cursor-workflow/        # Cursor-specific project context and spec
+├── .env.example                # Environment variable template
+└── *.md                        # Lifecycle documentation artifacts
 ```
 
 ## Getting Started
@@ -57,14 +60,53 @@ A full-stack support ticket management application built with Node.js/Express, R
 
 ## Documentation
 
+### Setup & Candidate
+
 | Document | Description |
 |----------|-------------|
+| [`candidate-info.md`](candidate-info.md) | Candidate information and setup summary |
+| [`database/setup-notes.md`](database/setup-notes.md) | MongoDB Atlas setup and seeding guide |
+
+### Requirements & Planning
+
+| Document | Description |
+|----------|-------------|
+| [`requirements-analysis.md`](requirements-analysis.md) | Requirement breakdown and edge cases |
+| [`acceptance-criteria.md`](acceptance-criteria.md) | Core acceptance checklist |
 | [`implementation-plan.md`](implementation-plan.md) | Master development checklist (all phases complete) |
-| [`api-contract.md`](api-contract.md) | REST API endpoint reference |
+
+### Design & API
+
+| Document | Description |
+|----------|-------------|
 | [`design-notes.md`](design-notes.md) | Architecture and design decisions |
-| [`tool-workflow.md`](tool-workflow.md) | Cursor-assisted development workflow |
-| [`debugging-notes.md`](debugging-notes.md) | Bugs encountered and resolutions |
+| [`data-model.md`](data-model.md) | Entity schemas and relationships |
+| [`api-contract.md`](api-contract.md) | REST API endpoint reference |
+| [`ui-flow.md`](ui-flow.md) | Frontend user flows and navigation |
+
+### Testing & Debugging
+
+| Document | Description |
+|----------|-------------|
+| [`test-strategy.md`](test-strategy.md) | Test scope and coverage decisions |
 | [`test-results.md`](test-results.md) | Integration test execution results |
+| [`debugging-notes.md`](debugging-notes.md) | Bugs encountered and resolutions |
+
+### AI Workflow & Review
+
+| Document | Description |
+|----------|-------------|
+| [`tool-workflow.md`](tool-workflow.md) | Cursor-assisted development workflow |
+| [`final-ai-usage-summary.md`](final-ai-usage-summary.md) | AI usage across the lifecycle |
+| [`ai-prompts/`](ai-prompts/) | Prompt history grouped by activity |
+| [`tool-specific/cursor-workflow/`](tool-specific/cursor-workflow/) | Cursor project context, spec, and tasks |
+| [`code-review-notes.md`](code-review-notes.md) | AI-assisted code review findings |
+| [`review-fixes.md`](review-fixes.md) | Changes made after review |
+
+### Submission
+
+| Document | Description |
+|----------|-------------|
 | [`reflection.md`](reflection.md) | Project reflection and learnings |
 | [`pr-description.md`](pr-description.md) | Pull request summary and test plan |
 

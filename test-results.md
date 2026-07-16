@@ -1,6 +1,6 @@
 # Test Results
 
-**Generated:** 2026-07-15T12:51:28.401Z
+**Generated:** 2026-07-16T05:39:41.948Z
 **Status:** PASSED
 **Test Suites:** 1 passed, 0 failed
 **Tests:** 4 passed, 0 failed
@@ -16,7 +16,7 @@
 
 ```
 console.log
-    ◇ injected env (2) from ../.env // tip: ⌘ enable debugging { debug: true }
+    ◇ injected env (2) from ../.env // tip: ⌘ override existing { override: true }
 
       at _log (node_modules/dotenv/lib/main.js:131:11)
 
